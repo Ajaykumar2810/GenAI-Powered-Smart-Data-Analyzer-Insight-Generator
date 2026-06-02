@@ -1,0 +1,16 @@
+
+FINAL ANALYSIS REPORT
+
+Total Revenue: 78,592,678.30
+
+Top Category: Set
+Top State: MAHARASHTRA
+Most Common Status: Shipped
+
+Monthly Insight:
+- Peak Month: 2022-04 (28,838,708.32)
+- Lowest Month: 2022-03 (101,683.85)
+
+Conclusion:
+The business shows strong performance with peak sales in 2022-04. 
+However, declining trends in later months suggest the need for improved strategies.
